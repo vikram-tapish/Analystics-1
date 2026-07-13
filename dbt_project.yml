@@ -39,7 +39,7 @@ models:
   my_new_project:
       +materialized: table
       staging:
-        +schema: staging
+        +schema: '{{ env_var("DBT_SILVER_SCHEMA","DBT_TVIKRAM") }}'
     # # Applies to all files under models/example/
     # example:
     #   +materialized: table
